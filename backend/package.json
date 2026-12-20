@@ -12,8 +12,8 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.19.2",
-    "mongodb": "^6.6.2",
-    "mongoose": "^8.4.0"
+    "mongodb": "^7.10.1",
+    "mongoose": "^9.13.6"
   },
   "description": ""
 }
